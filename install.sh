@@ -5,8 +5,13 @@ set -euo pipefail
 
 # Get the directory where this script is saved and resolve the ./skills folder relative to it
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+SOURCE_DIR="$SCRIPT_DIR/skills"
 
-source "$SCRIPT_DIR/config.sh"
+# Array of target directories where symlinks should be created
+TARGET_DIRS=(
+    "$HOME/.claude/skills"
+    "$HOME/.agents/skills"
+)
 
 # 1. Iterate through target directories
 for target in "${TARGET_DIRS[@]}"; do
