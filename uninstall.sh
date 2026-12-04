@@ -3,7 +3,7 @@
 # Exit on error, unset variables, or pipeline failures
 set -euo pipefail
 
-# Get the directory where this script is saved and resolve the ./skills folder relative to it
+# Get the directory where this script is saved
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 source "$SCRIPT_DIR/config.sh"
