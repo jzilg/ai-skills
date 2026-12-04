@@ -32,3 +32,9 @@ When generating or refactoring TypeScript code, strictly adhere to the following
 - Prefer arrow functions for all function definitions.
 - Keep helper/predicate functions tiny, reusable, and composable.
 - Use JSDoc comments sparingly, only when function intent cannot be rendered clear by descriptive parameter naming.
+
+## 5. Boolean Naming
+
+- Name every field, parameter, and constant that holds a boolean so it contains a state-indicating word such as `is`, `has`, or `are`.
+- Use names that read as clear statements, for example `userIsAuthenticated`, `userHasSecurePassword`, or `allUsersAreDeleted`.
+- Avoid ambiguous boolean names such as `authenticated`, `securePassword`, or `deletedUsers`.
